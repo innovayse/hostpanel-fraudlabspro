@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "blocks": [
+    { "kind": "header", "title": "page.order",
+      "actions": [
+        { "kind": "action", "label": "action.approve", "confirm": "action.approveConfirm", "style": "success",
+          "route": { "method": "post", "path": "/orders/{orderRef}/review" }, "body": { "decision": "approve" } },
+        { "kind": "action", "label": "action.reject", "confirm": "action.rejectConfirm", "style": "danger",
+          "route": { "method": "post", "path": "/orders/{orderRef}/review" }, "body": { "decision": "reject" } }
+      ] },
+    { "kind": "stat", "label": "label.decision",
+      "source": { "route": { "method": "get", "path": "/orders/{orderRef}/verdict" }, "field": "decision" } },
+    { "kind": "stat", "label": "label.score",
+      "source": { "route": { "method": "get", "path": "/orders/{orderRef}/verdict" }, "field": "score" } },
+    { "kind": "stat", "label": "label.vendorStatus",
+      "source": { "route": { "method": "get", "path": "/orders/{orderRef}/verdict" }, "field": "vendorStatus" } },
+    { "kind": "stat", "label": "label.cause",
+      "source": { "route": { "method": "get", "path": "/orders/{orderRef}/verdict" }, "field": "cause" } },
+    { "kind": "stat", "label": "label.review",
+      "source": { "route": { "method": "get", "path": "/orders/{orderRef}/verdict" }, "field": "reviewDecision" } }
+  ]
+}

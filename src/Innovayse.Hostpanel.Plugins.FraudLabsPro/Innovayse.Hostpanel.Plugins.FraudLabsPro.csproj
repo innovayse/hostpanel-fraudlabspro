@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- The target of the SDK package. A host on a newer runtime loads it as it is. -->
+    <TargetFramework>net8.0</TargetFramework>
+    <!-- The host lifts its reserved prefix only for the Innovayse.Hostpanel.Plugins. namespace. -->
+    <AssemblyName>Innovayse.Hostpanel.Plugins.FraudLabsPro</AssemblyName>
+    <RootNamespace>Innovayse.Hostpanel.Plugins.FraudLabsPro</RootNamespace>
+
+    <!-- Must equal "version" in plugin.json and the release tag (v1.0.0). -->
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Pinned in Directory.Packages.props to the SDK release that brings IFraudScoringPlugin (expected 3.19.0, not on
+         nuget.org yet). ExcludeAssets="runtime": the host already loads Hostpanel.Sdk.dll; a second copy breaks every
+         cast. -->
+    <PackageReference Include="Hostpanel.Sdk" ExcludeAssets="runtime" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="plugin.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="views\**\*.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="Innovayse.Hostpanel.Plugins.FraudLabsPro.Tests" />
+  </ItemGroup>
+
+</Project>

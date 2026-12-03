@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "blocks": [
+    { "kind": "header", "title": "page.connection" },
+    { "kind": "text", "text": "text.connection" },
+    { "kind": "stat", "label": "label.connection",
+      "source": { "route": { "method": "get", "path": "/connection" }, "field": "result" } }
+  ]
+}

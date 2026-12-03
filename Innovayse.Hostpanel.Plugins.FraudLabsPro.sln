@@ -1,0 +1,25 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Innovayse.Hostpanel.Plugins.FraudLabsPro", "src\Innovayse.Hostpanel.Plugins.FraudLabsPro\Innovayse.Hostpanel.Plugins.FraudLabsPro.csproj", "{4843F6D3-7A8A-4A85-B4D9-079FB83606DC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Innovayse.Hostpanel.Plugins.FraudLabsPro.Tests", "tests\Innovayse.Hostpanel.Plugins.FraudLabsPro.Tests\Innovayse.Hostpanel.Plugins.FraudLabsPro.Tests.csproj", "{47C984BA-7CE9-47F7-BD8E-4768E626B7DF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4843F6D3-7A8A-4A85-B4D9-079FB83606DC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4843F6D3-7A8A-4A85-B4D9-079FB83606DC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4843F6D3-7A8A-4A85-B4D9-079FB83606DC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4843F6D3-7A8A-4A85-B4D9-079FB83606DC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{47C984BA-7CE9-47F7-BD8E-4768E626B7DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{47C984BA-7CE9-47F7-BD8E-4768E626B7DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{47C984BA-7CE9-47F7-BD8E-4768E626B7DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{47C984BA-7CE9-47F7-BD8E-4768E626B7DF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
