@@ -59,10 +59,12 @@ jobs:
           cp "$out/Innovayse.Hostpanel.Plugins.FraudLabsPro.dll" dist/fraudlabs-pro/
           cp "$PROJECT_DIR/plugin.json" dist/fraudlabs-pro/
           cp CHANGELOG.md dist/fraudlabs-pro/
+          mkdir -p dist/fraudlabs-pro/assets
+          cp "$PROJECT_DIR/assets/icon.svg" dist/fraudlabs-pro/assets/
           cp -r "$PROJECT_DIR/views" dist/fraudlabs-pro/
           count=$(find dist/fraudlabs-pro -type f | wc -l)
-          if [ "$count" -ne "$((3 + $(find "$PROJECT_DIR/views" -type f | wc -l)))" ]; then
-            echo "Expected the assembly, the manifest, the changelog and the views only, found $count files."
+          if [ "$count" -ne "$((4 + $(find "$PROJECT_DIR/views" -type f | wc -l)))" ]; then
+            echo "Expected the assembly, the manifest, the changelog, the icon and the views only, found $count files."
             exit 1
           fi
           if [ -e "$out/Hostpanel.Sdk.dll" ]; then
